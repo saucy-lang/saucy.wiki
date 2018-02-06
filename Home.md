@@ -1,1 +1,0 @@
-# The Saucy Programming Language
